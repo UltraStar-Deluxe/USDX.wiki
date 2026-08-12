@@ -1,5 +1,5 @@
 * 1GHz CPU
-* OpenGL 1.2 support with current graphics card drivers installed
+* Support for OpenGL 2.0 *or* OpenGL ES 2.0, with current graphics card drivers installed
 * 200MB harddrive space + space for songs and videos
 * 512MB of free system RAM
 * for singing scores: one microphone per concurrent player
